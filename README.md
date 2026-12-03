@@ -1,6 +1,6 @@
 # Alexandre Schielke
 
-Engenheiro de Software Sênior (Back-end) em Belém, Pará. Remoto.
+Engenheiro de Software Sênior (Back-end) Pelotas - RS, Pará. Remoto.
 
 Trabalho com PHP e Laravel em produto de alto tráfego, com foco em segurança de autenticação, verificação de identidade e pagamentos. Fora da empresa, desenvolvo e opero sistemas web de ponta a ponta para clientes, do código ao deploy e ao monitoramento.
 
